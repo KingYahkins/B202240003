@@ -36,7 +36,7 @@ public class StudentInfo {
         short  Level = scanner.nextShort();
 
         System.out.println("Enter your GPA");
-        double gpa = scanner.nextDouble();
+        float gpa = scanner.nextFloat();
 
 
         // finding adult stats
